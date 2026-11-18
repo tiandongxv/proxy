@@ -3,7 +3,21 @@ payload:
   - DOMAIN-SUFFIX,btnull.org
   - DOMAIN-SUFFIX,temu.com
   - DOMAIN-SUFFIX,ipinfo.io
-  - DOMAIN-KEYWORD,ip2location
+  - DOMAIN-SUFFIX,ip2location.com
+  - DOMAIN-SUFFIX,ip2location.io
   - DOMAIN-SUFFIX,ipdata.co
-  - DOMAIN-KEYWORD,ip-api
+  - DOMAIN-SUFFIX,ip-api.com
   - DOMAIN-SUFFIX,whoer.net
+  - DOMAIN-SUFFIX,ipipv.com
+  - DOMAIN-SUFFIX,adspower.net
+  - DOMAIN-SUFFIX,yunlogin.com
+  - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,google-analytics.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,pki.goog
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt1-cn.com
