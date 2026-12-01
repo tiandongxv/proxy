@@ -6,9 +6,9 @@ payload:
   - DST-PORT,6568
   - DST-PORT,50001-50003
   - DOMAIN-SUFFIX,microsoft.com
-- DOMAIN-SUFFIX,windowsupdate.com
-- DOMAIN-SUFFIX,office.com
-- DOMAIN-SUFFIX,office365.com
-- DOMAIN-SUFFIX,live.com
-- DOMAIN-SUFFIX,msftconnecttest.com
-- DOMAIN-SUFFIX,msftncsi.com
+  - DOMAIN-SUFFIX,windowsupdate.com
+  - DOMAIN-SUFFIX,office.com
+  - DOMAIN-SUFFIX,office365.com
+  - DOMAIN-SUFFIX,live.com
+  - DOMAIN-SUFFIX,msftconnecttest.com
+  - DOMAIN-SUFFIX,msftncsi.com
